@@ -41,6 +41,8 @@ module.exports = {
 }
 ```
 
+> 使用CYB构建的项目支持以`webpack.config*.js`命名的webpack扩展配置，即可以将`webpack.config.eslint.js`中的配置合并到`webpack.config.js`文件中。
+
 **3、在`cyb.config.js`中配置启用开关**
 
 ```
