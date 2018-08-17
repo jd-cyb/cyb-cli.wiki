@@ -2,6 +2,7 @@
 - 在项目`cyb.config.js`中开启`useWebp`配置
 ```
 //cyb.config.js
+
 export default {
   useWebp: {
     available: true
@@ -12,6 +13,9 @@ export default {
 
 ## 高级配置
 ```
+//cyb.config.js
+
+export default {
   /**
    * 生产环境 启用 图片 => webp 自动化转换
    * 配置参考：https://github.com/imagemin/imagemin-webp
@@ -25,6 +29,6 @@ export default {
       sns: 80, //设置空间噪声整形的幅度在0和100之间
       lossless: false //无损编码图像
     }
-  },
-
+  }
+}
 ```
