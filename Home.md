@@ -112,6 +112,10 @@ CYB 支持使用ES6/ES7的标准特性开发jQuery项目，jQuery庞大生态圈
 - 自动化智能WebP解决方案。
 - 自动化页面中使用特殊字体解决方案。
 
+## 塞伯坦官方交流群（京东咚咚）
+
+群号:80012339
+
 ## License
 
 [MIT](http://opensource.org/licenses/MIT)
