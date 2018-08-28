@@ -247,4 +247,4 @@
 
 [MIT](http://opensource.org/licenses/MIT)
 
-Copyright (c) 2018, 京东-基础业务研发部-前端架构组
+Copyright (c) 2018, 京东-基础业务研发部-前端架构组-[塞伯坦前端小组](https://github.com/jd-cyb)
