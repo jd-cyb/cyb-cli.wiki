@@ -70,7 +70,7 @@ module.exports = {
 }
 ```
 
-CYB同时支持如`webpack.config.js`、`webpack.config.vue.js`、`webpack.config.eslint.js`等以`webpack.config`开头的配置文件。
+**支持独立webpack配置文件**
 
 ```
 project
@@ -78,3 +78,4 @@ project
 ├── webpack.config.eslint.js
 └── webpack.config.vue.js
 ```
+> CYB同时支持如`webpack.config.js`、`webpack.config.vue.js`、`webpack.config.eslint.js`等以`webpack.config`开头的配置文件。
