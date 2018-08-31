@@ -224,7 +224,7 @@
 
 致力于为业务研发提供高效的工程化解决方案！
 
-- 官方网站：[http://cyb.jd.com](http://cyb.jd.com)
+- 官方网站：[http://cyb.hestudy.com](http://cyb.hestudy.com)
 - github：[https://github.com/jd-cyb/cyb-cli](https://github.com/jd-cyb/cyb-cli)
 - Wiki使用文档：[https://github.com/jd-cyb/cyb-cli/wiki](https://github.com/jd-cyb/cyb-cli/wiki)
 - NPM：[https://www.npmjs.com/package/cyb-cli](https://www.npmjs.com/package/cyb-cli)
