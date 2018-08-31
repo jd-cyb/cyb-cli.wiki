@@ -1,6 +1,6 @@
 <h1 align="center">塞伯坦（Cybertron）- CYB</h1>
 
-[CYB](http://cyb.jd.com) 是面向前端模块化工程的构建工具。主要目的是帮助开发者统一前端开发模式和项目开发结构，提高功能扩展和降低维护成本，自动化前端工作流，提高开发效率和开发质量。
+[CYB](http://cyb.hestudy.com) 是面向前端模块化工程的构建工具。主要目的是帮助开发者统一前端开发模式和项目开发结构，提高功能扩展和降低维护成本，自动化前端工作流，提高开发效率和开发质量。
 
 ## 现状背景
 
@@ -230,10 +230,6 @@
 - NPM：[https://www.npmjs.com/package/cyb-cli](https://www.npmjs.com/package/cyb-cli)
 - Yarn：[https://yarnpkg.com/zh-Hans/package/cyb-cli](https://yarnpkg.com/zh-Hans/package/cyb-cli)
 - 塞伯坦前端小组：[https://github.com/jd-cyb](https://github.com/jd-cyb)
-
-## 塞伯坦官方交流群（京东咚咚）
-
-群号:80012339
 
 ## License
 
