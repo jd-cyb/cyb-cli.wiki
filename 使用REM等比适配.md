@@ -2,7 +2,7 @@ CYB已集成业界先进的移动端REM解决方案，开发人员照常使用`p
 
 > 如果您使用了第三方框架，比如`framework7`来开发项目，CYB也会自动将第三方框架中的`px`单位自动计算并转换为`rem`单位。
 
-- 在`cyb.config.js`中开启`userRem`配置
+- 在`cyb.config.js`中开启`useREM`配置
 ```
 // cyb.config.js
 
