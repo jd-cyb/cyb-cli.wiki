@@ -98,3 +98,5 @@ module.exports = proxy
 ```
 
 > `req`即`http.ClientRequest`，`res`即`http.ServerResponse`，具体参考：[nodejs的http模块](https://nodejs.org/dist/latest-v8.x/docs/api/http.html)。
+
+为了平衡工具的复杂度，cyb-cli不支持MOCK数据热更新，仅用于项目与数据整合的演示，更完善的MOCK服务请使用[塞伯坦CYBMOCK前端数据模拟服务器](https://github.com/jd-cyb/cybmock)。
