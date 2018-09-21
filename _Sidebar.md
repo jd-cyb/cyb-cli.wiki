@@ -18,4 +18,5 @@
 * [使用SFTP部署上线](使用SFTP部署上线)
 * [使用本地Mock服务](使用本地Mock服务)
 * [webpack功能扩展](webpack功能扩展)
+* [使用Proxy代理](使用Proxy代理)
 * [其它功能配置](其它功能配置)
