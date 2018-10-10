@@ -3,7 +3,7 @@
 > 如果使用`cyb init`创建项目，以下babel编译的相关配置会自动创建，无需手动配置。
 
 ## 使用Babel6
-**1、安装babel依赖包**
+**1、安装依赖包**
 
 ```
 npm install --save-dev babel-core babel-preset-env babel-loader babel-runtime babel-plugin-transform-runtime babel-preset-stage-0 babel-polyfill
