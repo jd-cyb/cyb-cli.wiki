@@ -1,0 +1,63 @@
+为了更加灵活的配置使用Babel，cyb-cli自v1.4版本起放弃高度封装的策略，将babel编译移入项目中独立配置。
+
+## 使用Babel6
+**1、安装babel依赖包**
+
+```
+npm install --save-dev babel-core babel-preset-env babel-loader babel-runtime babel-plugin-transform-runtime babel-preset-stage-0 babel-polyfill
+```
+
+**2、在`webpack.config.js`配置babel-loader**
+
+```
+// webpack.config.js
+module.exports = {
+  module: {
+    rules: [{
+      test: /\.js$/,
+      exclude: /(node_modules|bower_components)/,
+      use: {
+        loader: 'babel-loader',
+        options: {
+          babelrc: true
+        }
+      }
+    }]
+  }
+}
+
+```
+
+**3、配置`.babelrc`**
+
+```
+// .babelrc
+{
+    "presets": [
+        ["env",
+        {
+            "modules": false,
+            "targets":
+            {
+                "browsers": ["> 1%", "last 2 versions", "not ie <= 8"]
+            }
+        }],
+        "stage-0"
+    ],
+    "plugins": ["transform-runtime"],
+    "env":
+    {
+        "development":
+        {
+            "presets": [],
+            "plugins": []
+        },
+        "production":
+        {
+            "presets": [],
+            "plugins": []
+        }
+    }
+}
+```
+
