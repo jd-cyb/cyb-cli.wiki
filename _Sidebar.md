@@ -19,4 +19,5 @@
 * [使用本地Mock服务](使用本地Mock服务)
 * [webpack功能扩展](webpack功能扩展)
 * [使用Proxy代理](使用Proxy代理)
+* [使用Babel编译](使用Babel编译)
 * [其它功能配置](其它功能配置)
