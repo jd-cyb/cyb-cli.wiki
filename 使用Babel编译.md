@@ -1,8 +1,12 @@
-为了更加灵活的配置使用Babel，cyb-cli自v1.4版本起放弃高度封装的策略，将babel编译移入项目中独立配置。
+# 使用Babel编译
 
-> 如果使用`cyb init`创建项目，以下babel编译的相关配置会自动创建，无需手动配置。
+::: tip
+为了更加灵活的配置使用Babel，cyb-cli自v1.4版本起放弃高度封装的策略，将babel编译移入项目中独立配置。
+如果使用`cyb init`创建项目，以下babel编译的相关配置会自动创建，无需手动配置。
+:::
 
 ## 使用Babel6
+
 **1、安装依赖包**
 
 ```
@@ -11,7 +15,7 @@ npm install --save-dev babel-core babel-preset-env babel-loader babel-runtime ba
 
 **2、在`webpack.config.js`配置babel-loader**
 
-```
+``` js
 // webpack.config.js
 module.exports = {
   module: {
@@ -32,7 +36,7 @@ module.exports = {
 
 **3、配置`.babelrc`**
 
-```
+``` json
 // .babelrc
 {
     "presets": [
