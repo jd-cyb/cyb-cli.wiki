@@ -1,8 +1,10 @@
+# 使用Proxy代理
+
 把请求代理转发到其他服务器，用于解决前端请求跨域，或使用其它服务器的MOCK数据。
 
 ## 开始使用
 
-```
+``` js
 //cyb.config.js
 module.exports = {
   proxy: {
@@ -19,7 +21,7 @@ module.exports = {
 
 ## 高级使用(配置多个请求转发)
 
-```
+``` js
 //cyb.config.js
 module.exports = {
   proxy: [{
