@@ -1,9 +1,16 @@
+# 使用REM等比适配
+
+::: tip
 CYB已集成业界先进的移动端REM解决方案，开发人员照常使用`px`单位书写样式，CYB会将样式中的`px`单位根据配置自动计算并转换为`rem`单位。
+:::
 
 > 如果您使用了第三方框架，比如`framework7`来开发项目，CYB也会自动将第三方框架中的`px`单位自动计算并转换为`rem`单位。
 
+## 开始使用
+
 - 在`cyb.config.js`中开启`useREM`配置
-```
+
+``` js
 // cyb.config.js
 
 export default {
@@ -15,7 +22,8 @@ export default {
 }
 ```
 - 在`src/static/style`样式目录新建公共样式`rem.less`(或者sass/scss/styl)
-```
+
+``` bash
 static
 └── styles
     ├── index.less
@@ -24,7 +32,8 @@ static
         └── rem.less
 ```
 以上`rem.less`内容为：
-```
+
+``` less
 /* rem.less */
 
 // REM 适配
@@ -73,7 +82,8 @@ html {
 > 可自行根据实际项目使用高级配置设置基准值，CYB默认使用iphone6屏幕下`16px`为基准值。
 
 - 在项目公共样式引入`rem.less`
-```
+
+``` less
 /* index.less 或 common.less */
 @import "./lib/rem.less";
 ```
@@ -83,7 +93,8 @@ html {
 > 如果某些样式不需要`REM`转换，可使用大写的`Px`或`PX`，CYB将忽略转换。
 
 ## 高级配置
-```
+
+``` js
 // cyb.config.js
 export default {
   /**
