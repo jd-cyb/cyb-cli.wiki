@@ -1,8 +1,10 @@
+# 使用本地Mock服务
+
 ## 开始使用
 
 在项目目录新建`cyb.config.mock.js`，填入以下示例内容：
 
-```
+``` js
 //cyb.config.mock.js
 
 const proxy = {
@@ -23,7 +25,8 @@ module.exports = proxy
 **返回的数据支持对象、数组、以及函数、或者`mockjs`等mock框架，几乎可以模拟任何的数据格式和数据环境。**
 
 - **支持数组**
-```
+
+``` js
 //cyb.config.mock.js
 
 const proxy = {
@@ -45,7 +48,8 @@ module.exports = proxy
 ```
 
 - **支持`mockjs`**
-```
+
+``` js
 //cyb.config.mock.js
 
 import mockjs from 'mockjs'
@@ -58,7 +62,8 @@ module.exports = proxy
 ```
 
 - **支持函数**
-```
+
+``` js
 //cyb.config.mock.js
 
 const proxy = {
