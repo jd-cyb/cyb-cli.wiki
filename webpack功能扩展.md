@@ -1,8 +1,10 @@
+# webpack功能扩展
+
 CYB集成了最新v4版本的webpack，由于webpack本身超级强大的功能和扩展能力，CYB只对webpack基本的使用方式做了封装，并提供`webpack.config.js`的接口配置文件，根据项目的实际需求，可以扩展webpack更多功能的`loader`和`plugin`，以及个性化的灵活配置。
 
 **在`cyb.config.js`中提供webpack配置**
 
-```
+``` js
 // cyb.config.js
 
 module.exports = {
@@ -72,7 +74,7 @@ module.exports = {
 
 **支持独立webpack配置文件**
 
-```
+``` bash
 project
 ├── webpack.config.js
 ├── webpack.config.eslint.js
