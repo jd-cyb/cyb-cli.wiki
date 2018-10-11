@@ -1,6 +1,8 @@
+# 使用WebP图片解决方案
+
 ## 开始使用
 - 在项目`cyb.config.js`中开启`useWebp`配置
-```
+``` js
 //cyb.config.js
 
 export default {
@@ -12,7 +14,7 @@ export default {
 > 发布代码时会自动转换项目所有图片为`.webp`格式，并生成对应`.webp.css`样式，同时在所有html页面插入检测浏览器知否支持webp的JS代码，浏览器加载时，JS代码判断浏览器对webp的支持情况，并加载对应的`.css`或`.webp.css`文件
 
 ## 高级配置
-```
+``` js
 //cyb.config.js
 
 export default {
