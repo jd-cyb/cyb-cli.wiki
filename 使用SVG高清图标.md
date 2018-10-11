@@ -1,12 +1,17 @@
+# 使用SVG高清图标
+
 CYB使用`Svg Symbol`方式在项目中使用SVG，这是一种全新的使用方式，是未来的主流，也是业界目前推荐的用法。`Symbol`具有如下特点：
 - 支持多色图标，不再受单色限制。
 - 通过一些技巧，支持像字体那样，通过font-size,color来调整样式。
 - 支持 ie9+,及现代浏览器。
 
 ## 开始使用
+
 1、在`src/static/`目录下创建`svg`目录
+
 - 将设计师导出的所有svg文件存放在`src/static/svg/`目录下
-```
+
+``` js
 src
 └── static
     └── svg
@@ -18,12 +23,12 @@ src
 ```
 2、在页面入口`index.js`文件中引入svg
 
-```
+``` js
 import 'static/svg/business.svg'
 ```
 或者自动导入所有图标
 
-```
+``` js
 // requres and returns all modules that match
 const requireAll = requireContext => requireContext.keys().map(requireContext)
 // import all svg
@@ -31,13 +36,15 @@ const req = require.context('static/svg', true, /\.svg$/)
 requireAll(req)
 ```
 3、在html也模板文件中中直接使用SVG
-```
+
+``` html
 <svg class="icon" aria-hidden="true">
   <use xlink:href="#business"></use>
 </svg>
 ```
 **可在公共样式中添加如下样式：**
-```
+
+``` css
 .icon {
   /* 通过设置 font-size 来改变图标大小 */
   width: 1em;
@@ -52,7 +59,7 @@ requireAll(req)
 ```
 > 添加公共样式可以更好的控制图标属性。
 
-```
+``` html
 //所有html页面都会被插入Symbol后的svg内容
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
@@ -74,7 +81,7 @@ requireAll(req)
 > 样式中通过'font-size'和'color'来改变svg图像的大小及颜色。
 
 ## 高级配置
-```
+``` js
 //cyb.config.js
 export default {
   svgSprite: {
