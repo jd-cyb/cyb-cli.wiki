@@ -1,8 +1,10 @@
+# 全站资源添加CDN地址
+
 ## 开始使用
 
 **在`cyb.config.js`配置启用cdn地址替换**
 
-```
+``` js
 // cyb.config.js
 
 module.exports = {
@@ -21,7 +23,7 @@ module.exports = {
 
 > 发布代码时所有静态资源的url会自动添加cdn地址前缀。
 
-```
+``` html
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
@@ -57,7 +59,7 @@ module.exports = {
 
 **可以独立对js、css、图片、字体配置cdn地址前缀**
 
-```
+``` js
 // cyb.config.js
 
 module.exports = {
